@@ -6,8 +6,10 @@ L'application doit permettre de gérer les produits, les revendeurs et leurs com
 Développer les tests unitaires correspondant à la classe Commande.
 
 # Feuille de route
-* A la lecture des classes métiers fournis, reproduire le diagramme de classe ou le MCD.
+* A la lecture des classes métiers fournies, reproduire le diagramme de classe ou le MCD.
+* Identifier les scénarios de tests unitaires à réaliser
 * Se documenter sur la structure de données [Map](http://www.collectionsjs.com/).
 * Configurer un projet nodeJs simple (Empty Project et non Node Express Application)
 * Rédiger une classe de test permettant de tester de façon unitaire la classe Commande
+* Tester votre projet
 
