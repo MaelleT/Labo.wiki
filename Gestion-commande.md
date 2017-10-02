@@ -7,7 +7,7 @@ Développer les tests unitaires correspondant à la classe Commande.
 
 # Feuille de route
 * A la lecture des classes métiers fournis, reproduire le diagramme de classe ou le MCD.
-* Se documenter sur la structure de données Map.
+* Se documenter sur la structure de données [Map].
 * Configurer un projet nodeJs simple (Empty Project et non Node Express Application)
 * Rédiger une classe de test permettant de tester de façon unitaire la classe Commande
 
